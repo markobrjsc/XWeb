@@ -19,8 +19,10 @@
     "issuer": "Finanzamt Singen",
     "year": "2026"
   },
-  "meisterbrief-xaver-hildebrand": {
-    "title": "Meisterbrief Xaver Hildebrand",
-    "year": "2026"
+  "a4-blank-white-paper": {
+    "title": "a4 blank white paper",
+    "issuer": "Niemand",
+    "year": "2026",
+    "hidden": true
   }
 }
