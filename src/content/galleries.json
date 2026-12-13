@@ -1,6 +1,7 @@
 {
   "referenzen/leitungsbau-hausanschluss": {
     "order": [
+      "neu-mxlr6basf1w",
       "neu-muqiqn7l-0",
       "neu-murk4rha-0",
       "neu-murk4x7k-1",
@@ -13,11 +14,9 @@
     ],
     "hidden": [
       "neu-murk4rha-0",
-      "neu-murk4x7k-1",
       "neu-murk50um-2",
       "neu-murk5428-3",
       "01",
-      "neu-muqjn4u9-0",
       "neu-muqiubd9-0",
       "02"
     ]
@@ -52,14 +51,14 @@
   },
   "referenzen/erdbau-baugrube": {
     "order": [
+      "neu-mxlrbes9sgg",
       "neu-muqjkb02-0",
+      "neu-murkabwh-0",
       "01",
       "02",
-      "03",
-      "neu-murkabwh-0"
+      "03"
     ],
     "hidden": [
-      "neu-muqjkb02-0",
       "01",
       "02",
       "03"
