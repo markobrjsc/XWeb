@@ -28,5 +28,14 @@
   "meisterbrief-xaver-hildebrand": {
     "title": "Meisterbrief Xaver Hildebrand",
     "issuer": "Handwerkskammer Reutlingen 2027"
+  },
+  "meisterbrief-marco-schweizer": {
+    "title": "Meisterbrief Marco Schweizer",
+    "issuer": "Handwerkskammer Reutlingen 2022",
+    "year": "2026"
+  },
+  "urkunde-marie-luise-hildebrand": {
+    "title": "Urkunde Marie Luise Hildebrand",
+    "year": "2026"
   }
 }
