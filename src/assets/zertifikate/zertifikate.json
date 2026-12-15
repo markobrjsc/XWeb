@@ -3,6 +3,9 @@
     "title": "Meisterbrief Xaver Hildebrand",
     "issuer": "Handwerkskammer Reutlingen 2027"
   },
+  "meisterbrief-marco-schweizer": {
+    "title": "Meisterbrief Marco Schweizer"
+  },
   "verkehrssicherung-2024": {
     "title": "Verantwortlicher für die Verkehrssicherung von Arbeitsstellen im öffentlichen Verkehrsraum",
     "issuer": "Schaufelmann GmbH · Nachweis gemäß ZTV-SA 97 und MVAS 1999",
@@ -28,5 +31,8 @@
     "issuer": "Niemand",
     "year": "2026",
     "hidden": true
+  },
+  "urkunde-marie-luise-hildebrand": {
+    "title": "Urkunde Landschaftsgärtner-Cup 2019 – Marie-Luise Hildebrand"
   }
 }
